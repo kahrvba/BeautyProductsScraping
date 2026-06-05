@@ -10,7 +10,7 @@ enum34==1.1.1
 fake-useragent==0.0.8
 idna==2.0
 ipaddress==1.0.15
-lxml==3.5.0
+lxml==6.1.0
 mechanize==0.2.5
 pyOpenSSL==0.15.1
 pyasn1==0.1.9
