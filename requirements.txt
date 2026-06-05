@@ -1,6 +1,6 @@
 Pillow==3.0.0
 Scrapy==1.0.3
-Twisted==15.5.0
+Twisted==26.4.0rc2
 argparse==1.2.1
 cffi==1.4.1
 characteristic==14.3.0
