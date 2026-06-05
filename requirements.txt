@@ -1,5 +1,5 @@
 Pillow==3.0.0
-Scrapy==1.0.3
+Scrapy==2.16.0
 Twisted==15.5.0
 argparse==1.2.1
 cffi==1.4.1
